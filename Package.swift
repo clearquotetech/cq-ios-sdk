@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ClearQuoteSDK",
-            url: "https://github.com/clearquotetech/cq-ios-sdk/releases/download/v0.2.2/ClearQuoteSDK.xcframework.zip",
-            checksum: "b1bf8034d3064e8c55cf0b01a22f73773a6a5cc51dd28d25ba55bb0dee3fd9b9"
+            url: "https://github.com/clearquotetech/cq-ios-sdk/releases/download/v0.2.3-beta.1/ClearQuoteSDK.xcframework.zip",
+            checksum: "3d7a78c3f1931cd284eda57d5d7e5b3e4541d51b797ad84babda8c8729038ee8"
         ),
         .target(
             name: "ClearQuoteSDKDeps",
